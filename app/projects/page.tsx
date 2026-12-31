@@ -16,6 +16,12 @@ const projects = [
         description: "A habit-tracking productivity app that helps users build consistency in their desired habits, built with a team. I worked on the UI/UX.",
         tech: ["Swift", "SwiftUI", "Swift Charts"],
         href: "https://github.com/sofia-robles/Momentum",
+    },
+    {
+        title: "PocketLedger",
+        description: "A personal finance web app designed to help students track their spending, manage monthly budgets, and organize transactions using AI. This was built with a team, and I worked on the backend.",
+        tech: ["Java"],
+        href: "https://github.com/robles-sofia/PocketLedger_Project",
     }
 ]
 
