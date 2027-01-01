@@ -10,6 +10,20 @@
   --color-denim: #3D6E91;
 
   --font-sans: var(--font-geist-sans);
+
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
+
+  @keyframes twinkle {
+    0%, 100% { opacity: 0.2; }
+    50% { opacity: 1; }
+  }
+
+  --animate-tilt: tilt 2s ease-in-out infinite;
+
+  @keyframes tilt {
+    0%, 100% { transform: rotate(-10deg); }
+    50% { transform: rotate(10deg); }
+  }
 }
 
 body {
