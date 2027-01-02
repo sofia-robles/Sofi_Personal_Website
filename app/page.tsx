@@ -39,7 +39,7 @@ export default function Home() {
         I also learned to ski before I could ride a bike, and discovered a love for crochet.
       </p>
       <p className="mt-4">
-        I&rsquo;m currently looking for an internship or other opportunity where I can contribute meaningfully and continue to learn.
+        I am currently looking for an internship or other opportunity where I can contribute meaningfully and continue to learn.
       </p>
     </main>
   );

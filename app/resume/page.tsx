@@ -22,26 +22,26 @@ const experience = [
     {
         company: "SageNet",
         role: "AI & Business Analytics Intern",
-        dates: "2026 - present",
-        skills: "[insert skills pulled from resume]",
+        dates: "2026 - Present",
+        about: "Built a Power BI report with automated alerts that warn teams when clients are projected to or have already gone over their cellular plans, saving time and money. I also create reports, clean and organize data, and build then test AI tools for internal teams.",
     },
     {
         company: "Target",
         role: "Fulfillment Expert / Sales Associate",
         dates: "2023 - 2024",
-        skills: "[insert skills pulled from resume]",
+        about: "Processed sales and organized inventory while working with a team to meet daily goals.",
     },
     {
         company: "Starbucks (Inside Target)",
         role: "Barista",
-        dates: "2023 - 2024",
-        skills: "[insert skills pulled from resume]",
+        dates: "2024",
+        about: "Handled orders, payments, and customer issues in a fast-paced environment.",
     },
     {
         company: "Marble Slab Creamery",
         role: "Team Member",
         dates: "2022 - 2023",
-        skills: "[insert skills pulled from resume]",
+        about: "Prepared and served food product, and handled opening, closing, and cash procedures.",
     },
 ];
 
@@ -62,7 +62,7 @@ export default function Resume() {
 
         {/* education card */}
         <div className="rounded-3xl bg-gradient-to-br from-cloud via-cloud/30 to-cream p-12 shadow-lg shadow-denim/20 m-8">
-            <h2 className="text-2xl font-semi-bold text-center mb-8">Education</h2>
+            <h2 className="text-2xl font-semibold text-center mb-8">Education</h2>
             {education.map((item) => (
                 <div key={item.school} className="mb-6 text-center">
                     <h3 className="font-bold">{item.school}</h3>
@@ -75,13 +75,13 @@ export default function Resume() {
 
         {/* experience card */}
         <div className="rounded-3xl bg-gradient-to-br from-cloud via-cloud/30 to-cream p-12 shadow-lg shadow-denim/20 m-8">
-            <h2 className="text-2xl font-semi-bold text-center mb-8">Experience</h2>
+            <h2 className="text-2xl font-semibold text-center mb-8">Experience</h2>
             {experience.map((item) => (
                 <div key={item.company} className="mb-6 text-center">
                     <h3 className="font-bold">{item.company}</h3>
                     <p>{item.role}</p>
                     <p className="text-sm">{item.dates}</p>
-                    <p>{item.skills}</p>
+                    <p>{item.about}</p>
                 </div>
             ))}
         </div>
